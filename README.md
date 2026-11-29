@@ -553,7 +553,7 @@ bash tests/git-info-templates.sh       # git-info hook, pre-start-git-info and g
 
 Each check prints `ok` or `FAIL`; a `FAIL` line names the expectation that was not met and is followed by the script's output. A test file exits 1 when any check failed. In CI, the Skill Tests workflow (`.github/workflows/tests.yml`) runs every `tests/**/*.sh` on each pull request and on pushes to `main`, and fails when the repository ships scripts under `skills/*/scripts/` but no test ran.
 
-Not covered by tests: the DDEV templates under `skills/typo3-ddev/assets/templates/` other than the three git-info ones (their commands need a running DDEV project) and `scripts/verify-harness.sh`. The skill's Markdown is not executed; Skill Validation checks its structure, and Eval Validation checks the eval definitions in `evals/evals.json`. `pre-commit run --all-files` runs the hooks of [`.pre-commit-config.yaml`](.pre-commit-config.yaml) locally.
+Not covered by tests: the DDEV templates under `skills/typo3-ddev/assets/templates/` other than the three git-info ones (their commands need a running DDEV project). The skill's Markdown is not executed; Skill Validation checks its structure, and Eval Validation checks the eval definitions in `evals/evals.json`. `pre-commit run --all-files` runs the hooks of [`.pre-commit-config.yaml`](.pre-commit-config.yaml) locally.
 
 ### Dependencies
 
