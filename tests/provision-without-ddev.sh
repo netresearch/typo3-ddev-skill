@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # SPDX-License-Identifier: MIT
-# SPDX-FileCopyrightText: Netresearch DTT GmbH
+# SPDX-FileCopyrightText: Lufox Digital GmbH
 #
 # tests/provision-without-ddev.sh — behavioural tests for
 # skills/typo3-ddev/scripts/provision-without-ddev.sh.

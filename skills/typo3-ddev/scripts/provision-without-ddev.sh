@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # SPDX-License-Identifier: MIT
-# SPDX-FileCopyrightText: Netresearch DTT GmbH
+# SPDX-FileCopyrightText: Lufox Digital GmbH
 # Bring up a TYPO3 instance from a project's DDEV configuration, without DDEV.
 #
 # For environments that are already a container — CI, a devcontainer, an agent
