@@ -33,7 +33,7 @@ repos:
         # ignores skills/*/assets/, which contains them.
         exclude: ^skills/[^/]+/assets/templates/
 
-  - repo: https://github.com/netresearch/skill-repo-skill
+  - repo: https://github.com/lufox-digital/skill-repo-skill
     rev: v4.5.0
     hooks:
       - id: validate-skill

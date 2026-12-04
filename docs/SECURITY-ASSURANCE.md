@@ -3,7 +3,7 @@
 
 # Security assurance case — typo3-ddev-skill
 
-This document states what a user can expect from this repository in terms of security, and argues why that expectation holds. Every claim names the file that implements it. Reporting a vulnerability: see the [security policy](https://github.com/netresearch/.github/blob/main/SECURITY.md). Components: [ARCHITECTURE.md](ARCHITECTURE.md).
+This document states what a user can expect from this repository in terms of security, and argues why that expectation holds. Every claim names the file that implements it. Reporting a vulnerability: see the [security policy](https://github.com/lufox-digital/.github/blob/main/SECURITY.md). Components: [ARCHITECTURE.md](ARCHITECTURE.md).
 
 ## What the repository ships
 
@@ -72,7 +72,7 @@ The environment this skill builds is for local development and testing. It is no
 | A released archive is tampered with, or released from an unsigned tag | The release workflow refuses lightweight and unsigned tags, and publishes a Cosign-signed `SHA256SUMS.txt` and build-provenance attestations for the archives | `.github/workflows/release.yml` (calls the skill-repo-skill release reusable) |
 | A secret is committed | GitHub secret scanning with push protection (a repository setting) rejects pushes containing a recognised secret; Betterleaks scans every push to `main` and every pull request to `main`; a finding fails the `All security checks` gate, which is required on `main` | `.github/workflows/security.yml` |
 | A vulnerable or malicious dependency is added | Dependency review fails on vulnerabilities of severity high or above in a pull request; Composer Audit checks the Composer dependencies against known advisories; Renovate proposes updates, including pre-commit hook revisions | `.github/workflows/security.yml`, `renovate.json` |
-| Insecure code or workflow patterns | Opengrep SAST, with findings handled under the [organisation's static analysis rule](https://github.com/netresearch/.github/blob/main/SECURITY.md#static-analysis-sast); zizmor analyses the workflows; ShellCheck runs on every `*.sh` file in Skill Validation | `.github/workflows/security.yml`, `.github/workflows/lint.yml` |
+| Insecure code or workflow patterns | Opengrep SAST, with findings handled under the [organisation's static analysis rule](https://github.com/lufox-digital/.github/blob/main/SECURITY.md#static-analysis-sast); zizmor analyses the workflows; ShellCheck runs on every `*.sh` file in Skill Validation | `.github/workflows/security.yml`, `.github/workflows/lint.yml` |
 
 Which of these checks must pass before a pull request can merge is set in the branch protection of `main`, not in this repository. On 2026-10-23 it required Skill Validation, Eval Validation, Skill Tests, DCO and `All security checks` (the `gate` job of `security.yml`, which fails when Betterleaks, zizmor, dependency review, Composer Audit with Opengrep or CodeQL fails), as well as signed commits, and a repository ruleset added a `code_scanning` rule that blocks a merge on CodeQL security alerts of severity high or higher and on CodeQL alerts of level error; Harness Verification and Template Drift ran on pull requests without being required.
 
