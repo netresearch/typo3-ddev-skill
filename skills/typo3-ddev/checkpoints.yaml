@@ -151,9 +151,9 @@ mechanical:
     desc: "Composer version should be set to 2"
 
   # === HOOKS CONFIGURATION ===
-  # `ddev setup` is the Netresearch standard one-shot install entry point:
+  # `ddev setup` is the Lufox standard one-shot install entry point:
   # composer install, database creation, docs render, asset preparation.
-  # Single source of truth across all Netresearch TYPO3 projects. Makefile /
+  # Single source of truth across all Lufox TYPO3 projects. Makefile /
   # shell aliases (e.g. `make up`) should delegate to `ddev setup`.
   #
   # The skill's own template ships it as a HOST command,
@@ -177,7 +177,7 @@ mechanical:
       done
       exit 1
     severity: warning
-    desc: "A `ddev setup` command (.ddev/commands/host/setup as the skill's template ships it, or .ddev/commands/web/setup) is the canonical one-shot install entry point (Netresearch convention — Makefile / aliases delegate to it)"
+    desc: "A `ddev setup` command (.ddev/commands/host/setup as the skill's template ships it, or .ddev/commands/web/setup) is the canonical one-shot install entry point (Lufox convention — Makefile / aliases delegate to it)"
 
   - id: DD-18
     type: regex

@@ -27,7 +27,7 @@ ls ext_emconf.php
 
 ```bash
 cd ~/.claude/skills/
-git clone https://github.com/netresearch/typo3-ddev-skill.git
+git clone https://github.com/lufox-digital/typo3-ddev-skill.git
 ```
 
 ## Step 2: Navigate to Your Extension
